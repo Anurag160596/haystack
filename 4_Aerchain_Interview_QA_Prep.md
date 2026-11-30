@@ -6,7 +6,7 @@ Short answers you can say out loud. Documents: 1 Strategy (8 pages, the plan), 1
 
 ## 0. Your 30-second summary
 
-> "After the event we had 200 conversations with procurement leaders across oil & gas, healthcare and consumer goods. I picked the theme that works across all three: **human vs. agentic**. Every CPO has accepted that agents are coming; what stalls them is three questions: what should agents own, what stays with people, and how do decisions stay controlled? My follow-up is six plain emails over 23 days, built around one asset: **the Aerchain Proof Run**, a two-page brief with one edition per industry. It answers those three questions on four real use cases per industry, shows each as today vs. with Aerchain's agents, and offers a free 30-minute demo on a request like theirs, inside limits they set. The goal is 25–30 demos from about 140 engaged contacts in 30 days."
+> "After the event we had 200 conversations with procurement leaders across oil & gas, healthcare and consumer goods. I picked the theme that works across all three: **human vs. agentic**. Every CPO has accepted that agents are coming; what stalls them is three questions: what should agents own, what stays with people, and how do decisions stay controlled? My follow-up is six plain emails over 23 days, built around one asset: **the Aerchain Proof Run**, a one-page brief with one edition per industry. It answers those three questions on four real use cases per industry, shows each as today vs. with Aerchain's agents, and offers a free 30-minute demo on a request like theirs, inside limits they set. The goal is 25–30 demos from about 140 engaged contacts in 30 days."
 
 ---
 
@@ -80,7 +80,7 @@ They move to a renewal-date nurture track. Naming a category is the strongest si
 
 ---
 
-## 4. The asset (two-page demo brief)
+## 4. The asset (one-page Proof Run brief)
 
 **Q: Why a demo brief instead of a case study?**
 The brief says there are no customer testimonials, only as-is and to-be documents. A CPO who wasn't at the event only needs three things:
@@ -88,7 +88,7 @@ The brief says there are no customer testimonials, only as-is and to-be document
 - what they'll leave with;
 - why they should trust Aerchain.
 
-So the brief does exactly that. Page 1 covers the demo. Page 2 covers why Aerchain and the proof.
+So the brief does exactly that, on one page: how far agents go, what they run, and how the Proof Run works.
 
 **Q: Walk me through it.**
 - **Page 1, in three sections:**
@@ -96,7 +96,7 @@ So the brief does exactly that. Page 1 covers the demo. Page 2 covers why Aercha
   - 1 · How far do agents go? One bar answers the assignment's three questions: brackets show what agents own (act within limits), what is shared (act with approval, advise) and what stays with people (never delegated); under each level is the control that keeps it in check (approval matrix by category, value, risk; one-click approval; risks flagged before award; hard stop, on record), on a scale from more autonomy to more oversight.
   - 2 · What Aerchain runs for you: the eight agents (Intake/Aera AI, Sourcing, Evaluation, Negotiation, Vendor Onboarding, Contract, Invoice, Analytics), each with its capability from aerchain.io and its use cases in that industry.
   - 3 · How the Proof Run works (modelled on Kore.ai's Proof Concierge): share your use cases → our team validates them within 1–2 days → we build your demo in 1–2 weeks on sample data → demo: you see the proof with your approvers.
-- **Page 2:** "Set your stop lines.": a worksheet the CPO fills in (tick who runs, proposes or signs per category, plus "above $___ it routes to ___", and a "Limits set by / Date" line). Then "What holds the line", "What agents take off the desk" (a ledger of platform-wide results), "Before you ask", a tear-off Proof Run ticket with the booking button, and one row of customer and investor logos.
+- **Bottom of the page:** customer and investor logos. The platform figures ($15B+ spend, 150K+ suppliers, 10x faster sourcing, 80% less manual work, 5x faster approvals) sit in one strip under the agent flow, with a line on ERP connectors, the 16-week model and the audit trail.
 - **Per-send personalisation:** the build takes EVENT, COMPANY, SDR, EMAIL and CAL (the SDR's calendar link) as inputs, so the SDR never edits the PDF by hand; with SEND=1 the build refuses to run if any field is missing. It is US Letter, about 330KB.
 
 **Q: How did you critique it?**
