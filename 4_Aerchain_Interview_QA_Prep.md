@@ -6,7 +6,7 @@ Short answers you can say out loud. Each one gives the answer first, then the ev
 
 ## 0. Your 30-second summary
 
-> "After the event we had 200 conversations with procurement leaders across oil & gas, healthcare and FMCG. I picked one theme that works across all three: **human vs. agentic, or who decides what**. Every CPO has accepted that AI agents are coming. The blocker is that nobody can say where the agent's authority ends, so finance, audit and safety teams won't sign off. My follow-up is six plain emails over 23 days, built around one asset: a two-page demo brief, with one version per industry. Its line is 'Autonomy you can dial': bring your use case, set the dial, watch agents run it. It starts with their use case, then shows how far agents go and where people decide, and why Aerchain. The goal is 25–30 demos from about 140 engaged contacts in 30 days."
+> "After the event we had 200 conversations with procurement leaders across oil & gas, healthcare and consumer goods. I picked the theme that works across all three: **human vs. agentic**. Every CPO has accepted that agents are coming; what stalls them is three questions: what should agents own, what stays with people, and how do decisions stay controlled? My follow-up is six plain emails over 23 days, built around one asset: **the Aerchain Proof Run**, a two-page brief with one edition per industry. It answers those three questions on four real use cases per industry, shows each as today vs. with Aerchain's agents, and offers a free 30-minute demo on a request like theirs, inside limits they set. The goal is 25–30 demos from about 140 engaged contacts in 30 days."
 
 ---
 
@@ -216,12 +216,9 @@ Their control features (autonomy per category, approval matrices, hard stops, lo
 
 ---
 
-## 8. Fix before you present
+## 8. Consistency check (done)
 
-1. **Strategy doc section 8** still describes the old one-pager ("Where the AI stops", the story cards, the tier map and the quiz). Update it to the two-page demo brief.
-2. **Strategy doc** still cites go.aerchain.io claims (300+ agents, Coupa/Ariba connectors, 16 weeks vs 14 months, Magic Links). That site is now offline, so align the strategy doc with the brief's live-verified facts.
-3. **Strategy doc and email** still mention Pavestone as an investor and use "where the AI stops" wording. Align them with the brief.
-4. ~~PDF file names~~ fixed: now `3a/3b/3c_Aerchain_Demo_Brief_*.pdf`.
+The strategy (doc 1), the email (doc 2) and the brief (doc 3) now tell one story: the Proof Run, bounded autonomy, four industry use cases, and only facts from the live aerchain.io. Claims from the offline go.aerchain.io (Pavestone, the "autonomy ladder", waves, Jaggaer, "coming soon" agents) have been removed from all three, and the PDFs are named Demo_Brief.
 
 ---
 
