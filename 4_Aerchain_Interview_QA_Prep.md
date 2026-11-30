@@ -278,3 +278,14 @@ The opener reads "At [Event], you told us: '[their words]'". It's only as strong
 
 
 **Q: Why these use cases?** They're where each industry's CPOs say it hurts. Oil & gas: MRO and spare parts while equipment waits, contractor prequalification, shutdown and turnaround services. Healthcare: purchased services (up to 25% of operating expense per Vizient), contracts signed locally that auto-renew, off-contract spend. Consumer goods: packaging repriced by resin and freight, freight as the top cause of delays, co-manufacturer coordination. Each is matched to an Aerchain agent the site describes: Intake, Evaluation, Negotiation, Vendor Onboarding, Contract, Analytics.
+
+---
+
+## 13. Controlled autonomy: what the analysts say (for the interview)
+
+- **Gartner (May 2026):** don't govern all agents the same way; classify them by autonomy level. At the level where agents write data or send communications, a human approves every action. At the top level, agents act independently within guardrails and humans review exceptions, audit logs and outcomes, with monitoring, rollback and circuit breakers. Gartner predicts 40% of enterprises will demote or decommission autonomous agents by 2027 because of governance failures.
+- **BCG (with MIT Sloan Management Review):** "graduated autonomy": shadow mode (agent suggests, human acts), supervised autonomy (execution pauses until a human signs off; falls back if confidence drops), guided autonomy (agent acts, human monitors). BCG's 2026 tech-procurement study: a clear majority of companies keep a human in control.
+- **Forrester:** "Autonomy is a design choice… bound and control it." Near-term value in procurement is augmentation, not full autonomy; accountability stays with humans; risk is highest where agents negotiate or transact on their own.
+- **McKinsey:** most procurement leaders still deploy agents use case by use case rather than redesigning end to end; output quality depends on a shared data ontology; only 27% of organizations review all gen AI outputs before use.
+
+How the brief uses it: the section 1 ladder (act within limits → act with approval → advise → never delegated) mirrors these levels, and each level names the Aerchain control that enforces it.
