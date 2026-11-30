@@ -101,7 +101,7 @@ So the brief does exactly that. Page 1 covers the demo. Page 2 covers why Aercha
   - How the 30 minutes run: four steps with owners and timing.
   - A proof strip ($15B+ spend, 150K+ suppliers, 40+ countries; trusted by AB InBev, WeWork, Euronet) and a "Book 30 minutes with [SDR]" button.
 - **Page 2:** why Aerchain (four cards), questions you'll ask (cost, how real, what next), proof (AB InBev 97% cycle-time cut, Manjushree 4.5% hard savings, the WeWork quote), the closing line "Autonomy you can dial. Bring one request.", then Trusted by and Backed by.
-- **Per-send personalisation:** the build takes EVENT, COMPANY, SDR, EMAIL and CAL (the SDR's calendar link) as inputs, so the SDR never edits the PDF by hand. It's US Letter, about 330KB.
+- **Per-send personalisation:** the build takes EVENT, COMPANY, SDR, EMAIL and CAL (the SDR's calendar link) as inputs, so the SDR never edits the PDF by hand; with SEND=1 the build refuses to run if any field is missing. It is US Letter, about 330KB.
 
 **Q: How did you critique it?**
 An independent reviewer, given only the PDFs, attacked it through five lenses: a CPO skimming for 20 seconds, a CFO or auditor, a hiring manager, a designer and the SDR. Round 1 found 23 issues and round 2 found 17 more. I fixed every one, or kept the point when the reviewer's "unpublished" flag was wrong (encryption, the one-quarter ramp and the Lumis investor are all on aerchain.io).
