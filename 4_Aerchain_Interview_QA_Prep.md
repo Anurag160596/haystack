@@ -95,9 +95,9 @@ So the brief does exactly that. Page 1 covers the demo. Page 2 covers why Aercha
   - The headline "Agents do the work. You draw the line.", under the label "Autonomy on your terms".
   - Four tiles: your use case live; what agents run; what your people keep; every decision on record.
   - "You leave with": where agents run and where people decide, a sample audit record, and a savings estimate for the spend agents could run.
-  - The numbers strip.
+  - The numbers strip: $15B+ total spend managed, 150K+ active suppliers, 40+ countries, 30+ languages, 75% faster implementation.
 - **Page 2:**
-  - Four differentiators: AI-native end to end; control you set; runs on top of your ERP; live in 16 weeks.
+  - Four differentiators: specialized agents end to end; control you set (approval matrices by category, value or risk); plugs into your ERP (SAP, Oracle, NetSuite); live in 16 weeks (Aerchain's ROI model).
   - Customer results.
   - A "Name your use case" call to action.
   - Customer and investor logos.
@@ -122,13 +122,8 @@ Be upfront that these were simulated readers. The real test is the SDRs' booking
 
 ## 5. Proof and honesty (expect pushback here)
 
-**Q: The numbers say $45B+ spend under management. Elsewhere Aerchain says $15B+. Which is right?**
-Aerchain publishes three figures:
-- $15B+ on aerchain.io;
-- $45B+ on go.aerchain.io;
-- $67B, in another block on go.aerchain.io.
-
-The brief uses $45B+ and cites go.aerchain.io. **Before this goes out, Aerchain marketing should confirm one figure and use it everywhere.** Raise this yourself; it shows rigour.
+**Q: Why $15B+ spend managed? I've seen bigger numbers from Aerchain.**
+The older go.aerchain.io site showed $45B+ and $67B, but that site is now offline (404). Every number on the brief is checked against the live aerchain.io homepage on 30 Nov 2026: $15B+, 150K+ suppliers, 40+ countries, 75% faster implementation. I dropped anything I couldn't verify live, including 300+ agents, 8.4% average savings, the Coupa/Ariba/Workday connectors and SOC 2. One more thing: aerchain.io/demo shows slightly different numbers (148K+, 39+, 74%), so Aerchain should standardise them.
 
 **Q: Aren't the customer results all Indian? Your buyers are US CPOs.**
 Yes. Aerchain's published proof is India and Middle East only. So the brief:
@@ -139,7 +134,14 @@ Yes. Aerchain's published proof is India and Middle East only. So the brief:
 A US reference would be the single biggest improvement.
 
 **Q: Did you invent anything?**
-No. Every capability on the page maps to Aerchain's site, including the 300+ agents, native connectors, 16-week go-live, Magic Links, SOC 2 and ISO 27001. I deliberately left things out:
+No. An independent fact-check matched every claim to a quote on the live aerchain.io:
+- the named agents (intake, evaluation, negotiation, onboarding, contract, invoice);
+- approval matrices "by category, value, or risk";
+- SAP, Oracle and NetSuite connectors;
+- the 16-week implementation from the ROI calculator;
+- the four customer results, using the site's exact labels.
+
+I deliberately left things out:
 - an Infor connector, which isn't on the published list;
 - commodity-index checks and sanctions monitoring;
 - estimated savings figures.
@@ -147,7 +149,11 @@ No. Every capability on the page maps to Aerchain's site, including the 300+ age
 Each of those was suggested in testing but isn't published.
 
 **Q: Why these logos and investors?**
-Every logo comes straight from Aerchain's website. The investors are the "Backed by" list on aerchain.io/about-us, plus the Infosys Innovation Fund banner. I dropped Pavestone because the current site doesn't show it.
+Every logo is an image file from aerchain.io, matched by its alt text. The investors are:
+- the "Backed by" wall on aerchain.io/about-us: IndiaMART, Season Two Ventures, JioGenNext, AB InBev Innovation Brewery and Supply Chain Labs by Lumis;
+- the site banner "Infosys Innovation Fund invests in Aerchain".
+
+I dropped Pavestone because the current site doesn't show it.
 
 ---
 
@@ -206,6 +212,6 @@ Their control features (autonomy per category, approval matrices, hard stops, lo
 ## 8. Fix before you present
 
 1. **Strategy doc section 8** still describes the old one-pager ("Where the AI stops", the story cards, the tier map and the quiz). Update it to the two-page demo brief.
-2. **Strategy doc risks table** says "quote none" of the conflicting spend figures, but the brief now shows $45B+. Either confirm the figure or adjust one of the two so they agree.
+2. **Strategy doc** still cites go.aerchain.io claims (300+ agents, Coupa/Ariba connectors, 16 weeks vs 14 months, Magic Links). That site is now offline, so align the strategy doc with the brief's live-verified facts.
 3. **Strategy doc and email** still mention Pavestone as an investor and use "where the AI stops" wording. Align them with the brief.
 4. **PDF file names** still say "OnePager"; each brief is now two pages.
