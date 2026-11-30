@@ -93,7 +93,8 @@ So the brief does exactly that. Page 1 covers the demo. Page 2 covers why Aercha
 **Q: Walk me through it.**
 - **Page 1 (modelled on Kore.ai's Proof Concierge format):**
   - Tag: "Following up from [Event] · For [Company]", plus the industry.
-  - Headline: "Bring one procurement request. Watch agents run it in 30 minutes." Sub-line: we bring sample bids, so nothing confidential leaves the building, and you decide where agents stop.
+  - Title: "The Aerchain Proof Run", a named offer like Kore.ai's "Proof Concierge". Tagline: "Bring your use case. See it solved, live, in 30 minutes."
+  - Subheading on the theme: "Bounded autonomy, proven on your request: agents do the work, you set where they stop." We bring sample bids, so nothing confidential leaves the building.
   - Three-box strip: no contract, no system access, 30 minutes.
   - Your use case: the industry scenario and three cards, each split into what the agents do and what you do.
   - Set the dial: Agents run it / Agents propose, you approve / Your team decides.
@@ -104,6 +105,9 @@ So the brief does exactly that. Page 1 covers the demo. Page 2 covers why Aercha
 
 **Q: How did you critique it?**
 An independent reviewer, given only the PDFs, attacked it through five lenses: a CPO skimming for 20 seconds, a CFO or auditor, a hiring manager, a designer and the SDR. Round 1 found 23 issues and round 2 found 17 more. I fixed every one, or kept the point when the reviewer's "unpublished" flag was wrong (encryption, the one-quarter ramp and the Lumis investor are all on aerchain.io).
+
+**Q: Why call it the "Proof Run"?**
+Naming the demo turns it into an offer, the way Kore.ai's "Proof Concierge" does. "Proof" says it's evidence, not a pitch; "Run" says the agents actually run your request. It's short enough for an SDR to say in a sentence: "Want to book a Proof Run on that re-quote?"
 
 **Q: Why does it look like Kore.ai's Proof Concierge?**
 That format turns a demo into an offer: one real use case, nothing to sign, no system access, clear steps and owners. A CPO who's skeptical of AI claims wants proof on their own request, and that's what the brief offers. I kept Aerchain's own name, colours and verified facts.
