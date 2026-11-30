@@ -100,7 +100,7 @@ So the brief does exactly that. Page 1 covers the demo. Page 2 covers why Aercha
   - Set the dial: Agents run it / Agents propose, you approve / Your team decides.
   - How the 30 minutes run: four steps with owners and timing.
   - A proof strip ($15B+ spend, 150K+ suppliers, 40+ countries; trusted by AB InBev, WeWork, Euronet) and a "Book 30 minutes with [SDR]" button.
-- **Page 2:** why Aerchain (four cards), questions you'll ask (cost, how real, what next), proof (AB InBev 97% cycle-time cut, Manjushree 4.5% hard savings, the WeWork quote), the closing line "Bounded autonomy. Give us one request.", then Trusted by and Backed by.
+- **Page 2:** why Aerchain (four cards), impact (cumulative platform figures), questions you'll ask (cost, how real, what next), the closing line "Bounded autonomy. Give us one request.", then Trusted by and Backed by.
 - **Per-send personalisation:** the build takes EVENT, COMPANY, SDR, EMAIL and CAL (the SDR's calendar link) as inputs, so the SDR never edits the PDF by hand; with SEND=1 the build refuses to run if any field is missing. It is US Letter, about 330KB.
 
 **Q: How did you critique it?**
@@ -250,10 +250,12 @@ Real acceptance is measured by the SDRs' booking rate, not by simulated readers.
 | "Will a bot negotiate with my suppliers?" | FAQ: agents negotiate only within the price targets and approval matrices you set; you approve every award. |
 | "How far do agents go?" | Section 2, the dial: agents run it / agents propose, you approve / your team decides, per industry. |
 | "How do we widen it safely?" | Dial note: widen limits category by category after reviewing agent approvals in the audit trail. |
-| "4.5% of what? Are these audited?" | Impact caption: results individual customers reported, as published; yours depend on category mix and baseline, modelled on the follow-up. |
+| "Are these numbers real? For whom?" | Impact shows only platform-wide figures Aerchain publishes ("The Aerchain Impact" and homepage totals); yours are modelled on the follow-up against your baseline. |
 | "What does it cost?" | FAQ: the Proof Run is free; pricing in writing on the first follow-up. |
 | "Does it work with our ERP?" | Built-in SAP, Oracle, NetSuite connectors; other ERPs confirmed on the follow-up. |
 | "Security?" | Encryption in transit and at rest; send your security questionnaire with the booking note. No certifications are claimed, because none are published. |
 | "How long to go live?" | Aerchain's model: 16 weeks, then a one-quarter ramp to run-rate. |
 
-**Why no customer names on the impact numbers?** The page is about the reader's own use case. Named results from Indian and Middle East customers invited "they're not like us". The numbers are still sourced to aerchain.io, and the logos sit separately under "Trusted by".
+**Why cumulative impact instead of per-customer results?** One-off customer numbers (97%, 100%, 4.5%) invite "of what, and who?" and pointed to Indian customers. The impact section now shows what Aerchain has delivered across customers: $15B+ total spend managed, 150K+ active suppliers, 40+ countries, 30+ languages, then 10x faster sourcing cycle, 80% less manual work, 5x faster approvals and 40% more accurate vendor selection, all from aerchain.io's "The Aerchain Impact" block and homepage.
+
+**Q: Why $15B+ and not $45B?** The $45B figure was on go.aerchain.io, which is now offline (404). The live aerchain.io homepage says $15B+ total spend managed, so that's what the brief uses. If Aerchain confirms a higher current figure, it's a one-line change.
