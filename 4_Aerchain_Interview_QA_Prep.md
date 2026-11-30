@@ -298,3 +298,9 @@ How the brief uses it: the section 1 ladder (act within limits → act with appr
 - No verified source covered the sector-specific "never delegated" decisions (MOC, VAC, label claims); treat those as informed judgment, not published fact.
 
 **Current page order (one page):** title and opener → Start your Proof Run with Aerchain (Minutes → 1–2 days → 1–2 weeks → Demo, with the booking button) → What can they run for you? (eight agents) → How far do agents go? (four levels with controls) → Why Aerchain → Impact (unnumbered; each section is its own panel, alternating white and light grey, with a navy edge marker) → Trusted by / Backed by. The offer comes first so a skimming CPO sees the ask before the explanation.
+
+**Q: What's Aerchain's differentiation?** (the brief's "Why Aerchain · Built to act, not just advise")
+- **Agents that negotiate, not just recommend:** the negotiation agent runs simultaneous multi-round negotiations with multiple suppliers, benchmarked against historical, internal and market prices (aerchain.io negotiation agent page).
+- **Suppliers bid any way they like:** "Vendors can submit bids in any format"; the platform processes emails, PDFs, ERP extracts and images (sourcing agent page, Why Aerchain).
+- **Your rules, no code:** no-code configurable workflows and approval matrices by category, value or risk (homepage, DIY framework).
+- **Keep your ERP, go live fast:** two-way sync with SAP, Oracle, NetSuite (integrations hub); "75% faster implementation" (homepage).
