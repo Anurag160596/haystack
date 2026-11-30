@@ -95,11 +95,10 @@ So the brief does exactly that. Page 1 covers the demo. Page 2 covers why Aercha
   - Tag: "Following up from [Event] · For [Company]", plus the industry.
   - Title: "The Aerchain Proof Run", a named offer like Kore.ai's "Proof Concierge". Tagline: "Give us your use case. See agents run it, with bounded autonomy."
   - Subheading: "Agents do the work; you set where they stop. Live in 30 minutes, on sample bids, not your data."
-  - Three-box strip: no contract, no system access, 30 minutes.
-  - Your use case: the industry scenario and three cards, each split into what the agents do and what you do.
-  - Set the dial: Agents run it / Agents propose, you approve / Your team decides.
-  - How the 30 minutes run: four steps with owners and timing.
-  - A proof strip ($15B+ spend, 150K+ suppliers, 40+ countries; trusted by AB InBev, WeWork, Euronet) and a "Book 30 minutes with [SDR]" button.
+  - Line under it: "Agents do the legwork. You keep the pen." Three ticks: nothing to sign, nothing to connect, 30 minutes live.
+  - 1 · Your Monday, run by agents: a five-step storyboard of the reader's own request (request in, RFQ out, bids compared, negotiated, your signature). The first four are marked Agent, the last one You. Other use cases sit in one line under it: "Or give us your own."
+  - 2 · Where agents stop: a dial bar over the three levels (agents run it / agents propose, you approve / your team decides).
+  - 3 · The 30 minutes: an agenda (0–5 set your dial, 5–25 watch it run, 25–30 keep the proof), then the booking button.
 - **Page 2:** why Aerchain (four cards), impact (cumulative platform figures), questions you'll ask (cost, how real, what next), the closing line "Bounded autonomy. Give us one request.", then Trusted by and Backed by.
 - **Per-send personalisation:** the build takes EVENT, COMPANY, SDR, EMAIL and CAL (the SDR's calendar link) as inputs, so the SDR never edits the PDF by hand; with SEND=1 the build refuses to run if any field is missing. It is US Letter, about 330KB.
 
