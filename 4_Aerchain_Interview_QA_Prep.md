@@ -276,5 +276,5 @@ Real acceptance is measured by the SDRs' booking rate, not by simulated readers.
 
 The opener reads "At [Event], you told us: '[their words]'". It's only as strong as the quote.
 - Use the prospect's own words from your notes, one sentence, in quotes. Strong: "I can't let a bot sign a contract." "Our auditors will ask who approved it." "We tried a pilot and it never scaled."
-- If you have no quote, use the concern they named: "you asked how far the agents go before a person signs".
+- If you have no quote, set ASKED instead of CONCERN (for example ASKED="how far the agents go before a person signs"). The opener then reads "At [Event], you asked how far the agents go before a person signs."
 - Never invent a quote. The build (SEND=1) refuses to run if the field is still the placeholder.
