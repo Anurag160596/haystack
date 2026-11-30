@@ -322,3 +322,10 @@ The rest are left out as not in these sectors:
 - Manjushree: FMCG packaging, but the site has only an unnamed icon mark for it.
 
 Confirm logo-usage rights before external use.
+
+**Customer research (deep research, 2026-11-30, claims checked three times each):**
+- **No new named customers turned up.** Aggregator claims (Marico, Britannia, Puma, Emami, Tata subsidiaries) appear only on directory sites such as StartupIntros, with no first-party source, so they are not used.
+- **Oil & gas, Reliance:** Aerchain's logo reads "Reliance Industries and Jio". Third-party evidence (Scalekit case study, Jun 2025) names "Reliance Jio", the telecom arm, and Aerchain went through the JioGenNext accelerator. No source ties Aerchain to Reliance's refining or petrochemicals business. The caption therefore says "Energy-to-telecom group", which describes the company and makes no claim about where Aerchain is deployed. If asked, say this.
+- **Healthcare, Cloudnine:** shown on the logo wall only, with no testimonial or case study. Narayana Health came up as a lead but was not verified.
+- **Consumer goods:** AB InBev is the strongest customer, backed by a named testimonial and the Scalekit case study. Relaxo is on the logo wall only. Manjushree is an FMCG packaging supplier with a named testimonial, but the site has no usable logo for it.
+- **Funding coverage:** coverage from Mar 2026 (Inc42, Entrepreneur India, YourStory) gives only totals: 50+ enterprise customers, ~30 countries, ~USD 45B spend under management.
