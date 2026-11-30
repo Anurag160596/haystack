@@ -289,3 +289,10 @@ The opener reads "At [Event], you told us: '[their words]'". It's only as strong
 - **McKinsey:** most procurement leaders still deploy agents use case by use case rather than redesigning end to end; output quality depends on a shared data ontology; only 27% of organizations review all gen AI outputs before use.
 
 How the brief uses it: the section 1 ladder (act within limits → act with approval → advise → never delegated) mirrors these levels, and each level names the Aerchain control that enforces it.
+
+**Verified by the deep-research run (each claim checked 3-0 against its source):**
+- The autonomy ladder is the shared pattern across IMDA (Singapore, 2026), Oliver Wyman (assist → recommend → execute with approvals → supervised execution), BCG (assistive → human in the loop → autonomy within set boundaries) and the Cloud Security Alliance. Autonomy is set by policy, not by how capable the model is.
+- Touchless lane vs human gate: standard terms, approved suppliers, spend within thresholds and low-risk suppliers can run touchless; strategic awards, supplier switches, material contract deviations, high-risk suppliers, segregation-of-duties conflicts and high-value irreversible payments need a person.
+- Trust data: in the Coupa/Incisiv survey, 72% would let agents transact but fewer than 1% do; buyers condition trust on audit trails (94%) and approval thresholds (90%); only 12% have policies codified well enough to automate. In BCG's survey the top barriers are trust in autonomous decisions (71%), accountability (53%) and auditability (48%).
+- Neither NIST nor Gartner publishes an official autonomy scale, so the brief cites BCG, Oliver Wyman and IMDA for the levels.
+- No verified source covered the sector-specific "never delegated" decisions (MOC, VAC, label claims); treat those as informed judgment, not published fact.
