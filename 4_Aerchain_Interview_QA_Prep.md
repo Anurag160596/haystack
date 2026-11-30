@@ -93,7 +93,7 @@ So the brief does exactly that. Page 1 covers the demo. Page 2 covers why Aercha
 **Q: Walk me through it.**
 - **Page 1 answers the assignment's theme sentence, in its own order** ("what AI agents should own, what remains with people, and how decisions stay controlled"):
   - Opener built on the event: "At [Event], you told us: '[what they said]'." The SDR fills in the prospect's own words. Then the three questions, and bounded autonomy defined in one line.
-  - 1 · What agents own: one example request, five steps, each with "Today:" (as-is) and what the agents do (to-be). This is the assignment's "as-is vs to-be, no testimonials" brief, applied. Steps carry platform-wide results from aerchain.io (10x faster sourcing, 80% less manual work, 5x faster approvals).
+  - 1 · What agents own: four industry use cases in a table, each with "Today:" (as-is), the Aerchain agent that runs it, what that agent does (aerchain.io's own wording) and where the reader steps in. Oil & gas: MRO and spare parts, shutdown and turnaround services, contractor onboarding, master service agreements. Healthcare: off-contract requests, purchased services, equipment and IT hardware RFPs, supplier onboarding. Consumer goods: packaging, freight and couriers, co-man and supplier onboarding, spend visibility. Under it: across Aerchain customers, 10x faster sourcing cycle, 80% less manual work, 5x faster approvals.
   - 2 · What stays with your people: agents handle it alone / agents prepare, you approve / only your team decides.
   - 3 · How you stay in control: rules you set, hard stops, a full record.
   - 4 · What happens on the call: a 30-minute agenda, then the booking box with "Before the call: pick one request, note your approval limits, and invite whoever approves."
@@ -278,3 +278,6 @@ The opener reads "At [Event], you told us: '[their words]'". It's only as strong
 - Use the prospect's own words from your notes, one sentence, in quotes. Strong: "I can't let a bot sign a contract." "Our auditors will ask who approved it." "We tried a pilot and it never scaled."
 - If you have no quote, set ASKED instead of CONCERN (for example ASKED="how far the agents go before a person signs"). The opener then reads "At [Event], you asked how far the agents go before a person signs."
 - Never invent a quote. The build (SEND=1) refuses to run if the field is still the placeholder.
+
+
+**Q: Why these use cases?** They're where each industry's CPOs say it hurts. Oil & gas: MRO and spare parts while equipment waits, contractor prequalification, shutdown and turnaround services. Healthcare: purchased services (up to 25% of operating expense per Vizient), contracts signed locally that auto-renew, off-contract spend. Consumer goods: packaging repriced by resin and freight, freight as the top cause of delays, co-manufacturer coordination. Each is matched to an Aerchain agent the site describes: Intake, Evaluation, Negotiation, Vendor Onboarding, Contract, Analytics.
