@@ -296,3 +296,5 @@ How the brief uses it: the section 1 ladder (act within limits → act with appr
 - Trust data: in the Coupa/Incisiv survey, 72% would let agents transact but fewer than 1% do; buyers condition trust on audit trails (94%) and approval thresholds (90%); only 12% have policies codified well enough to automate. In BCG's survey the top barriers are trust in autonomous decisions (71%), accountability (53%) and auditability (48%).
 - Neither NIST nor Gartner publishes an official autonomy scale, so the brief cites BCG, Oliver Wyman and IMDA for the levels.
 - No verified source covered the sector-specific "never delegated" decisions (MOC, VAC, label claims); treat those as informed judgment, not published fact.
+
+**Current page order (one page):** title and opener → Start your Proof Run with Aerchain (Minutes → 1–2 days → 1–2 weeks → Demo, with the booking button) → 1 · What can they run for you? (eight agents) → 2 · How far do agents go? (four levels with controls) → 3 · Why Aerchain → 4 · Impact → Trusted by / Backed by. The offer comes first so a skimming CPO sees the ask before the explanation.
