@@ -305,4 +305,9 @@ How the brief uses it: the section 1 ladder (act within limits → act with appr
 - **Your rules, no code:** no-code configurable workflows and approval matrices by category, value or risk (homepage, DIY framework).
 - **Keep your ERP, go live fast:** two-way sync with SAP, Oracle, NetSuite (integrations hub); "75% faster implementation" (homepage).
 
-**Customer logos by edition (sector-matched only, all from the aerchain.io customer strip):** Oil & gas: Reliance Industries and Jio. Healthcare: Cloudnine (hospital chain). Consumer goods: AB InBev, Relaxo. aerchain.io shows no other customers in these sectors (Manjushree appears only as an icon-only mark in a testimonial), so each edition shows only its genuine sector match rather than padding with unrelated logos. Confirm logo-usage rights before external use.
+**Customer logos by edition (every customer logo on aerchain.io, sorted by sector):** the live site shows 12 customers: 10 in the homepage logo strip (AB InBev, WeWork, Euronet, Universal Sompo General Insurance, Reliance Industries and Jio, Relaxo, Infosys, IndiQube, Cloudnine, CenturyPly) plus Manjushree and Cars24 in the testimonials.
+- Oil & gas (energy, industrial, infrastructure): Reliance Industries and Jio, CenturyPly, IndiQube, WeWork.
+- Healthcare (healthcare and regulated services): Cloudnine, Universal Sompo General Insurance, Euronet.
+- Consumer goods (consumer brands): AB InBev, Relaxo, Cars24.
+- Left out: Infosys (already shown under Backed by as Infosys Innovation Fund) and Manjushree (the site only has an icon mark with no name).
+- Direct sector matches: Reliance (energy), Cloudnine (hospitals), AB InBev and Relaxo (consumer). The others are the closest fit. Confirm logo-usage rights before external use.
