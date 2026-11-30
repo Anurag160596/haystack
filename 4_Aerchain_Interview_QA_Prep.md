@@ -91,13 +91,17 @@ The brief says there are no customer testimonials, only as-is and to-be document
 So the brief does exactly that. Page 1 covers the demo. Page 2 covers why Aerchain and the proof.
 
 **Q: Walk me through it.**
-- **Page 1 (use case first):**
-  - Hero: "Bring your use case. Set the dial. Watch agents run it.", under the label "Autonomy you can dial".
-  - 01 Your use case: a Monday-morning scenario and three example requests per industry.
-  - 02 Set the dial: three levels per industry. Agents run it / Agents propose, you approve / Your team decides. Set with approval matrices by category, value or risk.
-  - 03 Watch it run: your request live, held at your line, every decision on record. You leave with your dial settings, a sample audit record and a savings estimate.
-  - 04 Before you book: no system access needed; 16-week go-live model.
-- **Page 2:** why Aerchain (four differentiators), the proof (stats, customer results, WeWork quote), the "Name your use case" CTA, then Trusted by and Backed by logos.
+- **Page 1 (modelled on Kore.ai's Proof Concierge format):**
+  - Title and promise: "Your use case, proven." / "Every AI vendor promises autonomy. Aerchain proves it: on your request, at the level you set."
+  - Three-box strip: no contract, no system access, 30 minutes.
+  - 01 What it is: your request, run by agents, inside your rules, with the industry scenario and three example use cases, each naming the agent that runs it.
+  - 02 How it works: four steps with owners and timing (name the use case, set the dial, agents run it, take away the proof pack).
+  - 03 Set the dial: Agents run it / Agents propose, you approve / Your team decides, per industry.
+  - 04 Questions you'll ask: access, how real, cost, what happens if it works.
+- **Page 2:** why Aerchain (four differentiators), the proof (stats, customer results, WeWork quote), the closing line "Autonomy you can dial. Proven on your use case.", then Trusted by and Backed by logos.
+
+**Q: Why does it look like Kore.ai's Proof Concierge?**
+That format turns a demo into an offer: one real use case, nothing to sign, no system access, clear steps and owners. A CPO who's skeptical of AI claims wants proof on their own request, and that's what the brief offers. I kept Aerchain's own name, colours and verified facts.
 
 **Q: Why "Autonomy you can dial"?**
 Analysts describe agent control as levels or a dial: Salesforce talks about "dials to turn", Accenture about dialling autonomy up as agents prove themselves, the Cloud Security Alliance defines six autonomy levels, and Oliver Wyman says "managed autonomy". Nobody in procurement owns "dial" yet. "Governed autonomy" is Zycus's phrase, so I avoided it. "Bounded" and "controlled autonomy" aren't established terms and sound defensive. A dial also answers the CPO's real question, "to what level?", and says autonomy can go up over time.
