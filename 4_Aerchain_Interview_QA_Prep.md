@@ -91,14 +91,13 @@ The brief says there are no customer testimonials, only as-is and to-be document
 So the brief does exactly that. Page 1 covers the demo. Page 2 covers why Aerchain and the proof.
 
 **Q: Walk me through it.**
-- **Page 1 (modelled on Kore.ai's Proof Concierge format):**
-  - Tag: "Following up from [Event] · For [Company]", plus the industry.
-  - Title: "The Aerchain Proof Run", a named offer like Kore.ai's "Proof Concierge". Tagline: "Give us your use case. See agents run it, with bounded autonomy."
-  - Subheading: "Agents do the work; you set where they stop. Live in 30 minutes, on sample bids, not your data."
-  - Display line: "Agents do the legwork. You draw the line." ("You draw the line" in orange: orange marks human authority throughout, and "your line" is the one idea the whole brief repeats.)
-  - "A request like yours. Everything but the signature.": a monospace run log (01 intake agent, 02 RFQ, 03 evaluation agent, 04 negotiation agent), an orange dashed "Agents stop here" line, then 05 with a "Human sign-off" stamp and a signature blank. Other use cases in one line under it.
-  - "Where agents stop is your call, category by category.": three levels, with the human level behind an orange dashed boundary.
-  - "The 30 minutes.": set your stop lines, watch it run, keep the record. Ends "Turn over: set your stop lines →".
+- **Page 1 (modelled on Kore.ai's Proof Concierge format, written so any reader gets it in one pass):**
+  - Title "The Aerchain Proof Run", tagline "Give us your use case. See agents run it, with bounded autonomy.", and a line that defines the term: "Bounded autonomy means you decide which steps the AI agents handle on their own and which wait for your approval."
+  - Three boxes: nothing to sign, your request run on sample bids, 30 minutes live.
+  - 1 · What you'll see: one example request in five plain steps (the request comes in, suppliers are asked to quote, bids are compared, prices are negotiated, you approve). Steps 1–4 are marked Agent, step 5 You.
+  - 2 · How much control you keep: agents handle it alone / agents prepare, you approve / only your team decides, with industry examples.
+  - 3 · What happens on the call: minutes 0–5 set your limits, 5–25 watch the agents work, 25–30 take away the results.
+  - Booking band, with "Before the call: pick one request, note your approval limits, and invite whoever approves."
 - **Page 2:** "Set your stop lines.": a worksheet the CPO fills in (tick who runs, proposes or signs per category, plus "above $___ it routes to ___", and a "Limits set by / Date" line). Then "What holds the line", "What agents take off the desk" (a ledger of platform-wide results), "Before you ask", a tear-off Proof Run ticket with the booking button, and one row of customer and investor logos.
 - **Per-send personalisation:** the build takes EVENT, COMPANY, SDR, EMAIL and CAL (the SDR's calendar link) as inputs, so the SDR never edits the PDF by hand; with SEND=1 the build refuses to run if any field is missing. It is US Letter, about 330KB.
 
