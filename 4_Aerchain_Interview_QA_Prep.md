@@ -91,12 +91,11 @@ The brief says there are no customer testimonials, only as-is and to-be document
 So the brief does exactly that. Page 1 covers the demo. Page 2 covers why Aerchain and the proof.
 
 **Q: Walk me through it.**
-- **Page 1 answers the assignment's theme sentence, in its own order** ("what AI agents should own, what remains with people, and how decisions stay controlled"):
-  - Opener built on the event: "At [Event], you told us: '[what they said]'." The SDR fills in the prospect's own words. Then the three questions, and bounded autonomy defined in one line.
-  - 1 · What agents own: four industry use cases in a table, each with "Today:" (as-is), the Aerchain agent that runs it, what that agent does (aerchain.io's own wording) and where the reader steps in. Oil & gas: MRO and spare parts, shutdown and turnaround services, contractor onboarding, master service agreements. Healthcare: off-contract requests, purchased services, equipment and IT hardware RFPs, supplier onboarding. Consumer goods: packaging, freight and couriers, co-man and supplier onboarding, spend visibility. Under it: across Aerchain customers, 10x faster sourcing cycle, 80% less manual work, 5x faster approvals.
-  - 2 · What stays with your people: agents handle it alone / agents prepare, you approve / only your team decides.
-  - 3 · How you stay in control: rules you set, hard stops, a full record.
-  - 4 · What happens on the call: a 30-minute agenda, then the booking box with "Before the call: pick one request, note your approval limits, and invite whoever approves."
+- **Page 1, in three sections:**
+  - Opener: the prospect's own words from the event, the three questions leaders asked, and bounded autonomy in one line.
+  - 1 · How Aerchain keeps agents under control: agents handle it alone / agents prepare, you approve / only your team decides (per industry), then rules you set, hard stops (with one industry-specific stop) and a full record.
+  - 2 · What agents run for you: four industry use cases, each with the as-is hand-off chain, the Aerchain agent, what it does, and where you step in.
+  - 3 · How the Proof Run works (modelled on Kore.ai's Proof Concierge): share your use cases → our team validates them within two business days → we build your demo in 1–2 weeks on sample data → you see it run live with your approvers.
 - **Page 2:** "Set your stop lines.": a worksheet the CPO fills in (tick who runs, proposes or signs per category, plus "above $___ it routes to ___", and a "Limits set by / Date" line). Then "What holds the line", "What agents take off the desk" (a ledger of platform-wide results), "Before you ask", a tear-off Proof Run ticket with the booking button, and one row of customer and investor logos.
 - **Per-send personalisation:** the build takes EVENT, COMPANY, SDR, EMAIL and CAL (the SDR's calendar link) as inputs, so the SDR never edits the PDF by hand; with SEND=1 the build refuses to run if any field is missing. It is US Letter, about 330KB.
 
