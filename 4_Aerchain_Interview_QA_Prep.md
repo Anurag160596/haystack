@@ -100,7 +100,7 @@ So the brief does exactly that. Page 1 covers the demo. Page 2 covers why Aercha
   - Set the dial: Agents run it / Agents propose, you approve / Your team decides.
   - How the 30 minutes run: four steps with owners and timing.
   - A proof strip ($15B+ spend, 150K+ suppliers, 40+ countries; trusted by AB InBev, WeWork, Euronet) and a "Book 30 minutes with [SDR]" button.
-- **Page 2:** why Aerchain (four cards), questions you'll ask (cost, how real, what next), proof (AB InBev 97% cycle-time cut, Manjushree 4.5% hard savings, the WeWork quote), the closing line "Autonomy you can dial. Bring one request.", then Trusted by and Backed by.
+- **Page 2:** why Aerchain (four cards), questions you'll ask (cost, how real, what next), proof (AB InBev 97% cycle-time cut, Manjushree 4.5% hard savings, the WeWork quote), the closing line "Bounded autonomy. Bring one request.", then Trusted by and Backed by.
 - **Per-send personalisation:** the build takes EVENT, COMPANY, SDR, EMAIL and CAL (the SDR's calendar link) as inputs, so the SDR never edits the PDF by hand; with SEND=1 the build refuses to run if any field is missing. It is US Letter, about 330KB.
 
 **Q: How did you critique it?**
