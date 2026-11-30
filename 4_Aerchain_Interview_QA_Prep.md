@@ -216,3 +216,17 @@ Their control features (autonomy per category, approval matrices, hard stops, lo
 2. **Strategy doc** still cites go.aerchain.io claims (300+ agents, Coupa/Ariba connectors, 16 weeks vs 14 months, Magic Links). That site is now offline, so align the strategy doc with the brief's live-verified facts.
 3. **Strategy doc and email** still mention Pavestone as an investor and use "where the AI stops" wording. Align them with the brief.
 4. **PDF file names** still say "OnePager"; each brief is now two pages.
+
+---
+
+## 9. What I'd ask Aerchain for (to lift demo bookings)
+
+The latest simulated CPO panel scored clarity 8–10 and "would book" 4–8. Every fix that uses only published facts is already in the brief. These are the gaps that remain, and each needs Aerchain's input:
+
+1. **An industry-matched or US reference.** Oil & gas and healthcare readers had no peer proof.
+2. **Workday and Infor connectors.** Many US hospital systems run these, but only SAP, Oracle and NetSuite are published.
+3. **How the savings estimate is calculated, and pricing after the free demo.** Finance-led CPOs asked for both.
+4. **Who plays the suppliers in the live negotiation demo.** Engineers asked whether the bids are real or simulated.
+5. **Whether supplier ESG data is collected at onboarding.** ESG-focused consumer goods CPOs scored 4 until this is answered.
+
+Real acceptance is measured by the SDRs' booking rate, not by simulated readers.
