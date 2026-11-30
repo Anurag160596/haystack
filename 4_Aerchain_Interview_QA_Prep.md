@@ -274,7 +274,8 @@ Real acceptance is measured by the SDRs' booking rate, not by simulated readers.
 The opener reads "At [Event], you told us: '[their words]'". It's only as strong as the quote.
 - Use the prospect's own words from your notes, one sentence, in quotes. Strong: "I can't let a bot sign a contract." "Our auditors will ask who approved it." "We tried a pilot and it never scaled."
 - If you have no quote, set ASKED instead of CONCERN (for example ASKED="how far the agents go before a person signs"). The opener then reads "At [Event], you asked how far the agents go before a person signs."
-- Never invent a quote. The build (SEND=1) refuses to run if the field is still the placeholder.
+- Met only briefly (Tier 3)? Set TIER3=1 and the opener reads "At [Event], we met briefly. Most leaders there asked the same three questions…"
+- Never invent a quote. The build (SEND=1) refuses to run until one of CONCERN, ASKED or TIER3 is set.
 
 
 **Q: Why these use cases?** They're where each industry's CPOs say it hurts. Oil & gas: MRO and spare parts while equipment waits, contractor prequalification, shutdown and turnaround services. Healthcare: purchased services (up to 25% of operating expense per Vizient), contracts signed locally that auto-renew, off-contract spend. Consumer goods: packaging repriced by resin and freight, freight as the top cause of delays, co-manufacturer coordination. Each is matched to an Aerchain agent the site describes: Intake, Evaluation, Negotiation, Vendor Onboarding, Contract, Analytics.
