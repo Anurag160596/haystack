@@ -1,6 +1,6 @@
 # Aerchain PMM Assignment: Interview Q&A Prep
 
-Short answers you can say out loud. Each one gives the answer first, then the evidence. Numbers are from the strategy document (doc 1) and Aerchain's own sites.
+Short answers you can say out loud. Documents: 1 Strategy (8 pages, the plan), 1b Strategy appendix (full reasoning: theme scorecard, industry detail, buying group, risks, sources), 2 Email, 3a–3c Proof Run briefs. Each one gives the answer first, then the evidence. Numbers are from the strategy document (doc 1) and Aerchain's own sites.
 
 ---
 
