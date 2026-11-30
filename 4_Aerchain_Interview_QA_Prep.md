@@ -304,3 +304,5 @@ How the brief uses it: the section 1 ladder (act within limits → act with appr
 - **Suppliers bid any way they like:** "Vendors can submit bids in any format"; the platform processes emails, PDFs, ERP extracts and images (sourcing agent page, Why Aerchain).
 - **Your rules, no code:** no-code configurable workflows and approval matrices by category, value or risk (homepage, DIY framework).
 - **Keep your ERP, go live fast:** two-way sync with SAP, Oracle, NetSuite (integrations hub); "75% faster implementation" (homepage).
+
+**Customer logos by edition (all from the aerchain.io customer strip):** Oil & gas: Reliance Industries and Jio, CenturyPly, IndiQube. Healthcare: Cloudnine, Universal Sompo General Insurance, Euronet. Consumer goods: AB InBev, Relaxo, WeWork. Each edition leads with its most sector-relevant customer; no logo repeats across editions. Confirm logo-usage rights before external use.
