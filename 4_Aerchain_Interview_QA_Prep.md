@@ -91,13 +91,12 @@ The brief says there are no customer testimonials, only as-is and to-be document
 So the brief does exactly that. Page 1 covers the demo. Page 2 covers why Aerchain and the proof.
 
 **Q: Walk me through it.**
-- **Page 1 (modelled on Kore.ai's Proof Concierge format, written so any reader gets it in one pass):**
-  - Title "The Aerchain Proof Run", tagline "Give us your use case. See agents run it, with bounded autonomy.", and a line that defines the term: "Bounded autonomy means you decide which steps the AI agents handle on their own and which wait for your approval."
-  - Three boxes: nothing to sign, your request run on sample bids, 30 minutes live.
-  - 1 · What you'll see: one example request in five plain steps (the request comes in, suppliers are asked to quote, bids are compared, prices are negotiated, you approve). Steps 1–4 are marked Agent, step 5 You.
-  - 2 · How much control you keep: agents handle it alone / agents prepare, you approve / only your team decides, with industry examples.
-  - 3 · What happens on the call: minutes 0–5 set your limits, 5–25 watch the agents work, 25–30 take away the results.
-  - Booking band, with "Before the call: pick one request, note your approval limits, and invite whoever approves."
+- **Page 1 answers the assignment's theme sentence, in its own order** ("what AI agents should own, what remains with people, and how decisions stay controlled"):
+  - Opener built on the event: "At [Event], you told us: '[what they said]'." The SDR fills in the prospect's own words. Then the three questions, and bounded autonomy defined in one line.
+  - 1 · What agents own: one example request, five steps, each with "Today:" (as-is) and what the agents do (to-be). This is the assignment's "as-is vs to-be, no testimonials" brief, applied. Steps carry platform-wide results from aerchain.io (10x faster sourcing, 80% less manual work, 5x faster approvals).
+  - 2 · What stays with your people: agents handle it alone / agents prepare, you approve / only your team decides.
+  - 3 · How decisions stay controlled: rules you set, hard stops, a full record.
+  - 4 · What happens on the call: a 30-minute agenda, then the booking box with "Before the call: pick one request, note your approval limits, and invite whoever approves."
 - **Page 2:** "Set your stop lines.": a worksheet the CPO fills in (tick who runs, proposes or signs per category, plus "above $___ it routes to ___", and a "Limits set by / Date" line). Then "What holds the line", "What agents take off the desk" (a ledger of platform-wide results), "Before you ask", a tear-off Proof Run ticket with the booking button, and one row of customer and investor logos.
 - **Per-send personalisation:** the build takes EVENT, COMPANY, SDR, EMAIL and CAL (the SDR's calendar link) as inputs, so the SDR never edits the PDF by hand; with SEND=1 the build refuses to run if any field is missing. It is US Letter, about 330KB.
 
@@ -257,3 +256,16 @@ Real acceptance is measured by the SDRs' booking rate, not by simulated readers.
 **Why cumulative impact instead of per-customer results?** One-off customer numbers (97%, 100%, 4.5%) invite "of what, and who?" and pointed to Indian customers. The impact section now shows what Aerchain has delivered across customers: $15B+ total spend managed, 150K+ active suppliers, 40+ countries, 30+ languages, then 10x faster sourcing cycle, 80% less manual work, 5x faster approvals and 40% more accurate vendor selection, all from aerchain.io's "The Aerchain Impact" block and homepage.
 
 **Q: Why $15B+ and not $45B?** The $45B figure was on go.aerchain.io, which is now offline (404). The live aerchain.io homepage says $15B+ total spend managed, so that's what the brief uses. If Aerchain confirms a higher current figure, it's a one-line change.
+
+
+---
+
+## 11. How the asset maps to the assignment
+
+| The assignment asks for | Where the brief does it |
+|---|---|
+| Theme: human vs agentic ("what AI agents should own, what remains with people, how decisions stay controlled") | Page 1 sections 1, 2 and 3 are exactly those three questions, in that order. |
+| Build on the 200+ event conversations | Opener quotes the prospect's own words from the event (an SDR-filled field), then the three questions leaders asked most. |
+| Move prospects to a demo | The Proof Run: a free 30-minute demo on a request like theirs, with an agenda, a pre-call checklist and one booking button per page. |
+| No testimonials, only as-is vs to-be | Every step shows "Today:" vs what agents do. Impact numbers are platform-wide figures Aerchain publishes, not customer testimonials. |
+| Avoid AI slop; original point of view | A named offer (Proof Run), the reader's own request, industry-specific limits (DOA, MOC, VAC, label claims), and no buzzwords. |
