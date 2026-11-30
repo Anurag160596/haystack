@@ -1,0 +1,211 @@
+# Aerchain PMM Assignment: Interview Q&A Prep
+
+Short answers you can say out loud. Each one gives the answer first, then the evidence. Numbers are from the strategy document (doc 1) and Aerchain's own sites.
+
+---
+
+## 0. Your 30-second summary
+
+> "After the event we had 200 conversations with procurement leaders across oil & gas, healthcare and FMCG. I picked one theme that works across all three: **human vs. agentic, or who decides what**. Every CPO has accepted that AI agents are coming. The blocker is that nobody can say where the agent's authority ends, so finance, audit and safety teams won't sign off. My follow-up is six plain emails over 23 days, built around one asset: a two-page demo brief, with one version per industry. Its headline is 'Agents do the work. You draw the line.' It tells them exactly what they'll see in a 30-minute demo on their own use case, and why Aerchain. The goal is 25–30 demos from about 140 engaged contacts in 30 days."
+
+---
+
+## 1. Strategy and theme
+
+**Q: Why human vs. agentic, and not unified platform or legacy lock-in?**
+I scored all three themes from 1 to 5 on five tests: reach across all three industries, urgency, how well a demo can prove it, Aerchain's right to win, and how fast a CPO can act. Human vs. agentic scored 23 out of 25, lock-in 16 and unified 14. It's the only theme that:
+- every industry feels;
+- a 30-minute demo can actually prove;
+- a CPO can act on now, without waiting for an RFP or a renewal date.
+
+**Q: Isn't lock-in Aerchain's strongest card?**
+It's strong, but it moves slowly. That decision follows the incumbent's renewal date and brings in the CIO and legal early. So I didn't drop it; I used it as a supporting argument. Email 5 answers "we'll wait for our suite's AI": Aerchain sits on top of SAP, Oracle, Coupa or Ariba, so there's no migration.
+
+**Q: What's the problem, in one line?**
+Every company has a rulebook for who can approve what, and AI agents aren't in it. Until someone can show the line, the CFO, auditors and safety or clinical teams stop the project.
+
+**Q: Why now?**
+- Hackett 2026: AI entered procurement's top three priorities for the first time, but only 12% of companies have scaled it.
+- Gartner: 67% are discussing or planning agentic AI, but 60% are unhappy with how easy it is to implement.
+- Gartner also expects over 40% of agentic projects to be cancelled by 2027, partly because of weak risk controls.
+- Q1 is planning season, when boards ask for "the AI plan".
+
+**Q: Why one theme for three very different industries?**
+The question is the same in all three; only the example changes:
+- Oil & gas: safety-critical parts and contractors.
+- Healthcare: clinical products and value analysis committee (VAC) sign-off.
+- FMCG: specs, food safety and claims on the pack.
+
+One theme keeps the SDR programme simple. The industry versions carry the specifics.
+
+---
+
+## 2. Audience and segmentation
+
+**Q: Who are you writing to?**
+- **The decision maker:** the CPO or VP Procurement.
+- **The champion:** the head of Procurement Excellence or Digital Procurement, who actually runs the evaluation.
+- **The people who sign off:** CFO and audit, CIO and InfoSec, legal, plus the industry gatekeeper (HSE in oil & gas, infection prevention and the VAC in healthcare, quality in FMCG).
+
+**Q: How do you segment the 200?**
+Each contact gets an intent tier and a posture.
+- **Tier 1 (about 30), hot:** they asked for a next step. The SDR and AE call within 48 hours, with no email sequence.
+- **Tier 2 (about 110), engaged:** they get the full six-email cadence.
+- **Tier 3 (about 60), light:** they get three emails and the newsletter.
+
+Posture decides how each email opens:
+- **Guarded** ("I'm not letting a bot negotiate"): lead with control.
+- **Stalled** ("our pilot won't scale"): lead with the audit record and the phased rollout.
+- **Mandated** ("the board wants a plan"): lead with the line itself as the plan.
+
+---
+
+## 3. Cadence and email
+
+**Q: Walk me through the cadence.**
+Six plain-text emails, a LinkedIn touch and one call, over 23 days. Each email carries one idea and one ask:
+1. **Day 1:** what you said at the event.
+2. **Day 4:** the brief, sent as a tracked link.
+3. **Day 7:** a one-question call, for warm accounts only.
+4. **Day 9:** where the line sits in your industry, plus the first demo ask.
+5. **Day 12:** what your controller will ask. This goes to the champion, so it reaches the wider buying group.
+6. **Day 16:** when the agent is wrong, plus two specific time slots.
+7. **Day 23:** a polite exit that names the three moments this becomes urgent: an audit finding, a board mandate or a suite renewal.
+
+**Q: Why plain text and under 150 words?**
+It has to read like a note from the person they met, not a campaign. It sends one link at most, the subject line is lowercase, and every email includes one line that only the SDR who was there could write.
+
+**Q: What if they reply "we're locked in until 2027"?**
+They move to a renewal-date nurture track. Naming a category is the strongest signal: a solutions engineer maps it within 48 hours, and the SDR books the walkthrough.
+
+---
+
+## 4. The asset (two-page demo brief)
+
+**Q: Why a demo brief instead of a case study?**
+The brief says there are no customer testimonials, only as-is and to-be documents. A CPO who wasn't at the event only needs three things:
+- what they'll see in the demo;
+- what they'll leave with;
+- why they should trust Aerchain.
+
+So the brief does exactly that. Page 1 covers the demo. Page 2 covers why Aerchain and the proof.
+
+**Q: Walk me through it.**
+- **Page 1:**
+  - The headline "Agents do the work. You draw the line.", under the label "Autonomy on your terms".
+  - Four tiles: your use case live; what agents run; what your people keep; every decision on record.
+  - "You leave with": where agents run and where people decide, a sample audit record, and a savings estimate for the spend agents could run.
+  - The numbers strip.
+- **Page 2:**
+  - Four differentiators: AI-native end to end; control you set; runs on top of your ERP; live in 16 weeks.
+  - Customer results.
+  - A "Name your use case" call to action.
+  - Customer and investor logos.
+
+**Q: Why not use "bounded autonomy" as the headline?**
+My research found "bounded autonomy" isn't an established industry term. Analysts say "guardrails" or "levels of autonomy", and Oliver Wyman says "managed autonomy". So the concept sits under a plain headline any CPO gets in seven words, and the label says "Autonomy on your terms".
+
+**Q: How is it tailored by industry?**
+The tiles for what agents run and what people keep change per edition:
+- **Oil & gas:** spares re-quotes, T&M tickets checked against MSA rates, contractor prequalification. Hard stops on MOC (management of change), PSM (process safety) and AFE (approved capital budget).
+- **Healthcare:** off-contract requests and invoice price checks inside GPO tiers. Physician-preference items and clinical swaps stay with the VAC.
+- **Consumer goods:** packaging, co-man and freight bids to price targets, plus certificate expiry flags. Commodity hedges and product-safety calls stay with people.
+
+**Q: Why "name your use case" as the CTA?**
+Research shows buyers trust demos on their own data far more than vendor collateral (TrustRadius, Forrester). Oliver Wyman also advises CPOs to insist on a demo on their own data. It's also a low-friction ask: they can redact names and prices, and we'll sign an NDA first.
+
+**Q: How did you test it?**
+I used panels of simulated CPO readers: two per industry, with different backgrounds such as finance, engineering, clinical and ESG. They scored "would you book?" and "does it answer who decides?", and I fixed whatever they flagged. The latest panel scores 9/10 on both questions, and every reader would book.
+Be upfront that these were simulated readers. The real test is the SDRs' booking rate.
+
+---
+
+## 5. Proof and honesty (expect pushback here)
+
+**Q: The numbers say $45B+ spend under management. Elsewhere Aerchain says $15B+. Which is right?**
+Aerchain publishes three figures:
+- $15B+ on aerchain.io;
+- $45B+ on go.aerchain.io;
+- $67B, in another block on go.aerchain.io.
+
+The brief uses $45B+ and cites go.aerchain.io. **Before this goes out, Aerchain marketing should confirm one figure and use it everywhere.** Raise this yourself; it shows rigour.
+
+**Q: Aren't the customer results all Indian? Your buyers are US CPOs.**
+Yes. Aerchain's published proof is India and Middle East only. So the brief:
+- never implies a US reference;
+- credits each result to the customer by name;
+- makes the demo on their own use case the main proof.
+
+A US reference would be the single biggest improvement.
+
+**Q: Did you invent anything?**
+No. Every capability on the page maps to Aerchain's site, including the 300+ agents, native connectors, 16-week go-live, Magic Links, SOC 2 and ISO 27001. I deliberately left things out:
+- an Infor connector, which isn't on the published list;
+- commodity-index checks and sanctions monitoring;
+- estimated savings figures.
+
+Each of those was suggested in testing but isn't published.
+
+**Q: Why these logos and investors?**
+Every logo comes straight from Aerchain's website. The investors are the "Backed by" list on aerchain.io/about-us, plus the Infosys Innovation Fund banner. I dropped Pavestone because the current site doesn't show it.
+
+---
+
+## 6. Measurement and tracking
+
+**Q: How do you know who's interested?**
+Not from email opens; Apple Mail Privacy Protection inflates them. Instead, each account gets its own link to the brief, and the page tracks behaviour: read depth, time on page, return visits, a second person opening it (meaning it was forwarded) and clicks on "Book".
+- **10+ points:** the SDR calls the same day.
+- **5–9 points:** the next email goes out now.
+
+**Q: What does success look like at 30 days?**
+
+| Measure | 30-day target |
+|---|---|
+| Reply rate on email 1 | 25% |
+| Brief open rate | 50% |
+| Engaged reads (opened accounts that read half or more) | 50% |
+| Forward rate | 1 in 3 |
+| Contacts who name a category | 15% |
+| Demos held | 25–30 from about 140 contacts |
+
+These are planning assumptions, to be calibrated against Aerchain's own post-event history.
+
+**Q: What would you change after week one?**
+I'd read the results by industry and posture:
+- If Guarded contacts reply but don't book, lead with the as-is versus to-be story.
+- If Stalled contacts book but don't progress, audit wasn't in the room, so push email 4 to the champion earlier.
+
+---
+
+## 7. Curveballs
+
+**Q: What's the weakest part of your plan?**
+Two things:
+- **Thin oil & gas proof:** Aerchain has no oil & gas case study, so the edition leans on operational examples rather than claimed results.
+- **Inconsistent published numbers:** Aerchain's own figures don't match across its sites.
+
+Both need input from Aerchain, not better copy.
+
+**Q: Why should SDRs trust this over their usual follow-up?**
+- It's built on what the prospect actually said.
+- It asks for one thing at a time.
+- It gives a reason to book that a generic "great to meet you" email can't: a demo on their own use case.
+
+**Q: What would you tell Aerchain's marketing team?**
+Their control features (autonomy per category, approval matrices, hard stops, logged negotiation) are scattered across the site. The Responsible AI and Trust Center links lead nowhere. Publish a permanent "How control works" page; this campaign's theme becomes a lasting advantage.
+
+**Q: If you had another week?**
+- Get the spend figure confirmed.
+- Secure one US reference.
+- A/B test the subject line: "where the AI stops" vs. "who signs for the agent?".
+- Run the brief past five real CPOs or customer advisory board members.
+
+---
+
+## 8. Fix before you present
+
+1. **Strategy doc section 8** still describes the old one-pager ("Where the AI stops", the story cards, the tier map and the quiz). Update it to the two-page demo brief.
+2. **Strategy doc risks table** says "quote none" of the conflicting spend figures, but the brief now shows $45B+. Either confirm the figure or adjust one of the two so they agree.
+3. **Strategy doc and email** still mention Pavestone as an investor and use "where the AI stops" wording. Align them with the brief.
+4. **PDF file names** still say "OnePager"; each brief is now two pages.
