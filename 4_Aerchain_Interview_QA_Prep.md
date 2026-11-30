@@ -269,3 +269,12 @@ Real acceptance is measured by the SDRs' booking rate, not by simulated readers.
 | Move prospects to a demo | The Proof Run: a free 30-minute demo on a request like theirs, with an agenda, a pre-call checklist and one booking button per page. |
 | No testimonials, only as-is vs to-be | Every step shows "Today:" vs what agents do. Impact numbers are platform-wide figures Aerchain publishes, not customer testimonials. |
 | Avoid AI slop; original point of view | A named offer (Proof Run), the reader's own request, industry-specific limits (DOA, MOC, VAC, label claims), and no buzzwords. |
+
+---
+
+## 12. SDR guide: the event-quote field
+
+The opener reads "At [Event], you told us: '[their words]'". It's only as strong as the quote.
+- Use the prospect's own words from your notes, one sentence, in quotes. Strong: "I can't let a bot sign a contract." "Our auditors will ask who approved it." "We tried a pilot and it never scaled."
+- If you have no quote, use the concern they named: "you asked how far the agents go before a person signs".
+- Never invent a quote. The build (SEND=1) refuses to run if the field is still the placeholder.
