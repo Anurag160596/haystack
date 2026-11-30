@@ -94,7 +94,7 @@ So the brief does exactly that. Page 1 covers the demo. Page 2 covers why Aercha
 - **Page 1 (modelled on Kore.ai's Proof Concierge format):**
   - Tag: "Following up from [Event] · For [Company]", plus the industry.
   - Title: "The Aerchain Proof Run", a named offer like Kore.ai's "Proof Concierge". Tagline: "Give us your use case. See agents run it, with bounded autonomy."
-  - Subheading: "Agents do the work; you set where they stop. Live in 30 minutes, on sample bids, so nothing confidential leaves your building."
+  - Subheading: "Agents do the work; you set where they stop. Live in 30 minutes, on sample bids, not your data."
   - Three-box strip: no contract, no system access, 30 minutes.
   - Your use case: the industry scenario and three cards, each split into what the agents do and what you do.
   - Set the dial: Agents run it / Agents propose, you approve / Your team decides.
