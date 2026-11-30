@@ -92,13 +92,18 @@ So the brief does exactly that. Page 1 covers the demo. Page 2 covers why Aercha
 
 **Q: Walk me through it.**
 - **Page 1 (modelled on Kore.ai's Proof Concierge format):**
-  - Title and promise: "Your use case, proven." / "Every AI vendor promises autonomy. Aerchain proves it: on your request, at the level you set."
+  - Tag: "Following up from [Event] · For [Company]", plus the industry.
+  - Headline: "Bring one procurement request. Watch agents run it in 30 minutes." Sub-line: we bring sample bids, so nothing confidential leaves the building, and you decide where agents stop.
   - Three-box strip: no contract, no system access, 30 minutes.
-  - 01 What it is: your request, run by agents, inside your rules, with the industry scenario and three example use cases, each naming the agent that runs it.
-  - 02 How it works: four steps with owners and timing (name the use case, set the dial, agents run it, take away the proof pack).
-  - 03 Set the dial: Agents run it / Agents propose, you approve / Your team decides, per industry.
-  - 04 Questions you'll ask: access, how real, cost, what happens if it works.
-- **Page 2:** why Aerchain (four differentiators), the proof (stats, customer results, WeWork quote), the closing line "Autonomy you can dial. Proven on your use case.", then Trusted by and Backed by logos.
+  - Your use case: the industry scenario and three cards, each split into what the agents do and what you do.
+  - Set the dial: Agents run it / Agents propose, you approve / Your team decides.
+  - How the 30 minutes run: four steps with owners and timing.
+  - A proof strip ($15B+ spend, 150K+ suppliers, 40+ countries; trusted by AB InBev, WeWork, Euronet) and a "Book 30 minutes with [SDR]" button.
+- **Page 2:** why Aerchain (four cards), questions you'll ask (cost, how real, what next), proof (AB InBev 97% cycle-time cut, Manjushree 4.5% hard savings, the WeWork quote), the closing line "Autonomy you can dial. Bring one request.", then Trusted by and Backed by.
+- **Per-send personalisation:** the build takes EVENT, COMPANY, SDR, EMAIL and CAL (the SDR's calendar link) as inputs, so the SDR never edits the PDF by hand. It's US Letter, about 330KB.
+
+**Q: How did you critique it?**
+An independent reviewer, given only the PDFs, attacked it through five lenses: a CPO skimming for 20 seconds, a CFO or auditor, a hiring manager, a designer and the SDR. Round 1 found 23 issues and round 2 found 17 more. I fixed every one, or kept the point when the reviewer's "unpublished" flag was wrong (encryption, the one-quarter ramp and the Lumis investor are all on aerchain.io).
 
 **Q: Why does it look like Kore.ai's Proof Concierge?**
 That format turns a demo into an offer: one real use case, nothing to sign, no system access, clear steps and owners. A CPO who's skeptical of AI claims wants proof on their own request, and that's what the brief offers. I kept Aerchain's own name, colours and verified facts.
@@ -215,7 +220,7 @@ Their control features (autonomy per category, approval matrices, hard stops, lo
 1. **Strategy doc section 8** still describes the old one-pager ("Where the AI stops", the story cards, the tier map and the quiz). Update it to the two-page demo brief.
 2. **Strategy doc** still cites go.aerchain.io claims (300+ agents, Coupa/Ariba connectors, 16 weeks vs 14 months, Magic Links). That site is now offline, so align the strategy doc with the brief's live-verified facts.
 3. **Strategy doc and email** still mention Pavestone as an investor and use "where the AI stops" wording. Align them with the brief.
-4. **PDF file names** still say "OnePager"; each brief is now two pages.
+4. ~~PDF file names~~ fixed: now `3a/3b/3c_Aerchain_Demo_Brief_*.pdf`.
 
 ---
 
