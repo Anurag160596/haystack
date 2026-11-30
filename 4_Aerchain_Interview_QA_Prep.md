@@ -6,7 +6,7 @@ Short answers you can say out loud. Each one gives the answer first, then the ev
 
 ## 0. Your 30-second summary
 
-> "After the event we had 200 conversations with procurement leaders across oil & gas, healthcare and FMCG. I picked one theme that works across all three: **human vs. agentic, or who decides what**. Every CPO has accepted that AI agents are coming. The blocker is that nobody can say where the agent's authority ends, so finance, audit and safety teams won't sign off. My follow-up is six plain emails over 23 days, built around one asset: a two-page demo brief, with one version per industry. Its headline is 'Agents do the work. You draw the line.' It tells them exactly what they'll see in a 30-minute demo on their own use case, and why Aerchain. The goal is 25–30 demos from about 140 engaged contacts in 30 days."
+> "After the event we had 200 conversations with procurement leaders across oil & gas, healthcare and FMCG. I picked one theme that works across all three: **human vs. agentic, or who decides what**. Every CPO has accepted that AI agents are coming. The blocker is that nobody can say where the agent's authority ends, so finance, audit and safety teams won't sign off. My follow-up is six plain emails over 23 days, built around one asset: a two-page demo brief, with one version per industry. Its line is 'Autonomy you can dial': bring your use case, set the dial, watch agents run it. It starts with their use case, then shows how far agents go and where people decide, and why Aerchain. The goal is 25–30 demos from about 140 engaged contacts in 30 days."
 
 ---
 
@@ -91,22 +91,19 @@ The brief says there are no customer testimonials, only as-is and to-be document
 So the brief does exactly that. Page 1 covers the demo. Page 2 covers why Aerchain and the proof.
 
 **Q: Walk me through it.**
-- **Page 1:**
-  - The headline "Agents do the work. You draw the line.", under the label "Autonomy on your terms".
-  - Four tiles: your use case live; what agents run; what your people keep; every decision on record.
-  - "You leave with": where agents run and where people decide, a sample audit record, and a savings estimate for the spend agents could run.
-  - The numbers strip: $15B+ total spend managed, 150K+ active suppliers, 40+ countries, 30+ languages, 75% faster implementation.
-- **Page 2:**
-  - Four differentiators: specialized agents end to end; control you set (approval matrices by category, value or risk); plugs into your ERP (SAP, Oracle, NetSuite); live in 16 weeks (Aerchain's ROI model).
-  - Customer results.
-  - A "Name your use case" call to action.
-  - Customer and investor logos.
+- **Page 1 (use case first):**
+  - Hero: "Bring your use case. Set the dial. Watch agents run it.", under the label "Autonomy you can dial".
+  - 01 Your use case: a Monday-morning scenario and three example requests per industry.
+  - 02 Set the dial: three levels per industry. Agents run it / Agents propose, you approve / Your team decides. Set with approval matrices by category, value or risk.
+  - 03 Watch it run: your request live, held at your line, every decision on record. You leave with your dial settings, a sample audit record and a savings estimate.
+  - 04 Before you book: no system access needed; 16-week go-live model.
+- **Page 2:** why Aerchain (four differentiators), the proof (stats, customer results, WeWork quote), the "Name your use case" CTA, then Trusted by and Backed by logos.
 
-**Q: Why not use "bounded autonomy" as the headline?**
-My research found "bounded autonomy" isn't an established industry term. Analysts say "guardrails" or "levels of autonomy", and Oliver Wyman says "managed autonomy". So the concept sits under a plain headline any CPO gets in seven words, and the label says "Autonomy on your terms".
+**Q: Why "Autonomy you can dial"?**
+Analysts describe agent control as levels or a dial: Salesforce talks about "dials to turn", Accenture about dialling autonomy up as agents prove themselves, the Cloud Security Alliance defines six autonomy levels, and Oliver Wyman says "managed autonomy". Nobody in procurement owns "dial" yet. "Governed autonomy" is Zycus's phrase, so I avoided it. "Bounded" and "controlled autonomy" aren't established terms and sound defensive. A dial also answers the CPO's real question, "to what level?", and says autonomy can go up over time.
 
 **Q: How is it tailored by industry?**
-The tiles for what agents run and what people keep change per edition:
+The use cases and the three dial levels change per edition:
 - **Oil & gas:** spares re-quotes, T&M tickets checked against MSA rates, contractor prequalification. Hard stops on MOC (management of change), PSM (process safety) and AFE (approved capital budget).
 - **Healthcare:** off-contract requests and invoice price checks inside GPO tiers. Physician-preference items and clinical swaps stay with the VAC.
 - **Consumer goods:** packaging, co-man and freight bids to price targets, plus certificate expiry flags. Commodity hedges and product-safety calls stay with people.
