@@ -239,3 +239,21 @@ The latest simulated CPO panel scored clarity 8–10 and "would book" 4–8. Eve
 5. **Whether supplier ESG data is collected at onboarding.** ESG-focused consumer goods CPOs scored 4 until this is answered.
 
 Real acceptance is measured by the SDRs' booking rate, not by simulated readers.
+
+---
+
+## 10. Objections a CPO or CFO will raise, and where the brief answers them
+
+| Objection | Where it's answered |
+|---|---|
+| "Is it my data or a demo script?" | Subheading: a 30-minute live demo on sample bids, not your data. Step 03: agents run a request like yours. |
+| "Will a bot negotiate with my suppliers?" | FAQ: agents negotiate only within the price targets and approval matrices you set; you approve every award. |
+| "How far do agents go?" | Section 2, the dial: agents run it / agents propose, you approve / your team decides, per industry. |
+| "How do we widen it safely?" | Dial note: widen limits category by category after reviewing agent approvals in the audit trail. |
+| "4.5% of what? Are these audited?" | Impact caption: results individual customers reported, as published; yours depend on category mix and baseline, modelled on the follow-up. |
+| "What does it cost?" | FAQ: the Proof Run is free; pricing in writing on the first follow-up. |
+| "Does it work with our ERP?" | Built-in SAP, Oracle, NetSuite connectors; other ERPs confirmed on the follow-up. |
+| "Security?" | Encryption in transit and at rest; send your security questionnaire with the booking note. No certifications are claimed, because none are published. |
+| "How long to go live?" | Aerchain's model: 16 weeks, then a one-quarter ramp to run-rate. |
+
+**Why no customer names on the impact numbers?** The page is about the reader's own use case. Named results from Indian and Middle East customers invited "they're not like us". The numbers are still sourced to aerchain.io, and the logos sit separately under "Trusted by".
