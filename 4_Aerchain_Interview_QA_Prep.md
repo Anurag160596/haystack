@@ -95,7 +95,7 @@ So the brief does exactly that. Page 1 covers the demo. Page 2 covers why Aercha
   - Tag: "Following up from [Event] · For [Company]", plus the industry.
   - Title: "The Aerchain Proof Run", a named offer like Kore.ai's "Proof Concierge". Tagline: "Give us your use case. See agents run it, with bounded autonomy."
   - Subheading: "Agents do the work; you set where they stop. Live in 30 minutes, on sample bids, not your data."
-  - Display line: "Agents do the legwork. You keep the pen." ("You keep the pen" in orange: orange is reserved for human authority throughout.)
+  - Display line: "Agents do the legwork. You draw the line." ("You draw the line" in orange: orange marks human authority throughout, and "your line" is the one idea the whole brief repeats.)
   - "A request like yours. Everything but the signature.": a monospace run log (01 intake agent, 02 RFQ, 03 evaluation agent, 04 negotiation agent), an orange dashed "Agents stop here" line, then 05 with a "Human sign-off" stamp and a signature blank. Other use cases in one line under it.
   - "Where agents stop is your call, category by category.": three levels, with the human level behind an orange dashed boundary.
   - "The 30 minutes.": set your stop lines, watch it run, keep the record. Ends "Turn over: set your stop lines →".
