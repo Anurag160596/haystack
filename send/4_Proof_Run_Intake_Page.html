@@ -38,14 +38,23 @@ label{display:block;font-size:13px;font-weight:600;color:#1F2340;margin:16px 0 6
 <div class="card">
 <h2>Start your Proof Run</h2><p class="sub">Takes about five minutes. We reply within 2 hours with two slots for a 30-minute scoping call. About 2 hours of your time in all.</p>
 <div class="row"><div><label>Full name</label><div class="in">Jane Smith</div></div><div><label>Work email</label><div class="in">jane@company.com</div></div></div>
-<div class="row"><div><label>Company</label><div class="in">Company name</div></div><div><label>Industry</label><div class="in">Oil &amp; gas ▾</div></div></div>
+<div class="row"><div><label>Company</label><div class="in">Company name</div></div><div><label>Industry</label><div class="in" id="ind">Oil &amp; gas ▾</div></div></div>
 <label>Which request should agents run?</label>
-<div class="chips"><span class="chip on">MRO spares</span><span class="chip">Contractor onboarding</span><span class="chip">Invoices</span><span class="chip">Other</span></div>
-<label>Describe the use case</label><div class="in ta">e.g. repeat MRO spares for pumps at two sites; today it takes 9 days from request to PO…</div>
+<div class="chips" id="chips"><span class="chip on">MRO spares</span><span class="chip">Contractor onboarding</span><span class="chip">Field invoices</span><span class="chip">Other</span></div>
+<label>Describe the use case</label><div class="in ta" id="uc">e.g. repeat MRO spares for pumps at two sites; today it takes 9 days from request to PO…</div>
 <label>Upload an SOP (optional: no upload needed to start)</label>
 <div class="drop">Unlocks once the NDA is signed · remove names and prices first</div>
 <label>Where should agents stop?</label><div class="in">e.g. anything over $25k needs my approval ▾</div>
 <label>Who signs off? (or tell us on the call)</label><div class="in">Name or role, e.g. Head of Finance</div>
 <div class="btn">Submit my use case →</div>
 <p class="fine">You own your inputs; used only to build your Proof Run. Terms shown are proposed.</p>
-</div></div></body></html>
+</div></div><script>
+(function(){var D={"oil-gas":["Oil & gas",["MRO spares","Contractor onboarding","Field invoices"],"e.g. repeat MRO spares for pumps at two sites; today it takes 9 days from request to PO…"],
+"healthcare":["Healthcare",["Off-contract requests","Purchased services","New clinical items"],"e.g. off-contract requests for lab consumables across three hospitals; today most skip the GPO contract…"],
+"fmcg":["Consumer goods",["Packaging RFQs","Freight lanes","Supplier invoices"],"e.g. packaging RFQs for a seasonal range; today each one takes three weeks of supplier back-and-forth…"]};
+var k=(location.hash||"").replace("#","");var d=D[k];if(!d)return;
+document.getElementById("ind").textContent=d[0]+" \u25BE";
+document.getElementById("chips").innerHTML=d[1].map(function(c,i){return '<span class="chip'+(i?'':' on')+'">'+c+'</span>';}).join("")+'<span class="chip">Other</span>';
+document.getElementById("uc").textContent=d[2];})();
+</script>
+</body></html>
