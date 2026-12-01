@@ -128,8 +128,8 @@ Be upfront that these were simulated readers. The real test is the SDRs' booking
 
 ## 5. Proof and honesty (expect pushback here)
 
-**Q: Why $15B+ spend managed? I've seen bigger numbers from Aerchain.**
-The older go.aerchain.io site showed $45B+ and $67B, but that site is now offline (404). Every number on the brief is checked against the live aerchain.io homepage on 30 Nov 2026: $15B+, 150K+ suppliers, 40+ countries, 75% faster implementation. I dropped anything I couldn't verify live, including 300+ agents, 8.4% average savings, the Coupa/Ariba/Workday connectors and SOC 2. One more thing: aerchain.io/demo shows slightly different numbers (148K+, 39+, 74%), so Aerchain should standardise them.
+**Q: Why $45B, when aerchain.io says $15B+?**
+The brief uses Aerchain's newest dated figures. They come from its $13M Series A announcement, led by Pavestone VC: about $45B spend managed, 50+ enterprise customers, 30+ countries (Inc42, 18 Mar 2026; Entrepreneur India, 19 Mar 2026). The homepage still shows older numbers: $15B+ and 40+ countries. Job pages say $20B+. The brief labels its figures "company-reported, Mar 2026" because none of them are audited or defined. 150K+ suppliers is the only figure taken from the homepage. I dropped "10x faster sourcing" and "5x faster approvals" because they have no stated baseline.
 
 **Q: Aren't the customer results all Indian? Your buyers are US CPOs.**
 Yes. Aerchain's published proof is India and Middle East only. So the brief:
@@ -251,7 +251,7 @@ Real acceptance is measured by the SDRs' booking rate, not by simulated readers.
 
 **Why cumulative impact instead of per-customer results?** One-off customer numbers (97%, 100%, 4.5%) invite "of what, and who?" and pointed to Indian customers. The impact section now shows what Aerchain has delivered across customers: $15B+ total spend managed, 150K+ active suppliers, 40+ countries, 30+ languages, then 10x faster sourcing cycle, 80% less manual work, 5x faster approvals and 40% more accurate vendor selection, all from aerchain.io's "The Aerchain Impact" block and homepage.
 
-**Q: Why $15B+ and not $45B?** The $45B figure was on go.aerchain.io, which is now offline (404). The live aerchain.io homepage says $15B+ total spend managed, so that's what the brief uses. If Aerchain confirms a higher current figure, it's a one-line change.
+**Q: Why $45B and not $15B+?** See the answer above: $45B is the newest dated figure, from the March 2026 Series A coverage.
 
 
 ---
