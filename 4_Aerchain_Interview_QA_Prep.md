@@ -276,6 +276,29 @@ Email 5's answer: Aerchain works with SAP, Oracle and NetSuite, so a team can te
 
 ---
 
+## 11. How is this different from Coupa or Ariba? (competitor research, Dec 2026)
+
+**One line:** rivals cap agents at a user's permissions and log what the system did. Aerchain lets the buyer set the agent's limits by category, value or risk, sends only exceptions to a person, and keeps every approval on record.
+
+| Vendor | Their control story (own words) | Your answer |
+|---|---|---|
+| GEP | "Agents inherit user permissions, they never exceed them"; immutable logs | Limits set on the agent by the buyer, not just inherited from a user |
+| Ivalua | Agent follows "an accountable user's" boundary; continuous audit trail | A record of the limit that applied and who approved it |
+| JAGGAER | "A human at every approval checkpoint" | Gartner warns this causes approval fatigue; Aerchain routes only exceptions |
+| Coupa | "Assist, Advise, Act hierarchy that you control" | The brief shows the levels concretely, with an example per industry |
+| SAP Ariba | "Governance built in" (vision); its sourcing assistant only *recommends* negotiation strategies | Agents that negotiate within your playbooks today |
+| Keelvar | Customer rules, thresholds and escalation (closest match) | Aerchain covers the full source-to-pay flow with nine agents, not just tail sourcing |
+| Fairmarkit | Routine buys "without human intervention"; private beta | Configurable per category, value and risk; live |
+
+**Analyst backing:**
+- **Gartner (26 May 2026):** binary governance ("either locked down or fully trusted") is the root cause of agent failure. Gartner proposes **four levels: Observe, Advise, Act with Approval, Act Autonomously**, and predicts 40% of enterprises will demote or decommission autonomous agents by 2027.
+- **Your ladder mirrors Gartner's proportional model.** Say so in the interview.
+- **Hackett (2025):** agents need roles, escalation logic, approvals and audit-grade traceability before they get autonomy.
+
+*Not covered by the research: Zycus, Zip, Pactum, Globality, Levelpath.*
+
+---
+
 ## 9. Last-minute checklist
 - [ ] Say the pitch in 60 seconds without notes.
 - [ ] Walk the one-pager top to bottom in 90 seconds.
