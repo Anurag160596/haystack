@@ -337,3 +337,14 @@ Confirm logo-usage rights before external use.
 - **Why does the Proof Run scale with 2 solutions engineers?** It's built on the prospect's own request, at about 5 builds a week. The cadence books more than can be held, so 30 are booked, 20 are held in 30 days and the rest roll into January. Tier 1 accounts jump the queue.
 - **Why no outcome numbers?** No customer evidence exists for these industries. Any time saving would be invented, even if labelled "illustrative". The Proof Run is where the number gets measured, on their own request.
 - **Why do "FMCG", "consumer goods" and "CPG" all appear?** On purpose. The assignment and European readers say FMCG, the brief's edition label says consumer goods, and US data sources (KPMG) say CPG. All three mean the same segment.
+
+**Q: Where do the per-request numbers on the cards come from (3x, 5x, 30%, 80–90%)?**
+Each comes from the page for the agent doing the work on aerchain.io:
+- Negotiation: 3x faster deal closures; 80% time saved on deal finalization.
+- Vendor Onboarding: 5x faster vendor activation.
+- Invoice: 5x faster processing; 80% faster issue resolution.
+- Intake: 3x faster approval cycles.
+- Sourcing: 30% better cost efficiency; 40% more accurate supplier matches.
+- Evaluation: 80–90% less evaluation time.
+
+They are vendor-reported, with no stated baseline, and the brief says so. Each one names the business metric the request moves: cycle time, cost or supplier quality. The Proof Run is where the prospect sees it measured on their own request.
