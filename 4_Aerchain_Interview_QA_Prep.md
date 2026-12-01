@@ -331,3 +331,8 @@ Confirm logo-usage rights before external use.
 - **Funding coverage:** coverage from Mar 2026 (Inc42, Entrepreneur India, YourStory) gives only totals: 50+ enterprise customers, ~30 countries, ~USD 45B spend under management.
 
 **Trusted by removed (final):** the brief now shows only "Backed by", with all six investors in one row. It has no customer logos: the customer research found too few sector-matched customers with solid evidence. The customer mapping above stays here as interview prep in case someone asks who uses Aerchain.
+
+**Be ready to defend in the final round (panel review notes):**
+- **Why one theme across three industries, not three tracks?** One argument (who signs for what) applies to every CPO. The industry shows up in the rows, the "You keep these" line and the baseline, so SDRs run one cadence with three inserts instead of three campaigns.
+- **Why does the Proof Run scale with 2 solutions engineers?** It's built on the prospect's own request, at about 5 builds a week. The cadence books more than can be held, so 30 are booked, 20 are held in 30 days and the rest roll into January. Tier 1 accounts jump the queue.
+- **Why no outcome numbers?** No customer evidence exists for these industries. Any time saving would be invented, even if labelled "illustrative". The Proof Run is where the number gets measured, on their own request.
