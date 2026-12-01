@@ -1,3 +1,5 @@
+> **Note (1 Dec 2026):** the BCG "71% trust" figure could not be re-verified at any BCG source, so the deck no longer cites it. Don't quote it in the interview; use Hackett (80% vs 12%, 17 Mar 2026) or Gartner (40%+ of agentic AI projects cancelled by 2027, 25 Jun 2025) instead.
+
 # Aerchain PMM Assignment: Interview Prep
 
 Prep notes for the final round, not part of the submission. They match the final files: 1 strategy, 1b appendix, 2 email, 3a–c one-page briefs.
