@@ -108,7 +108,7 @@ Prep notes for the final round, not part of the submission. They match the final
 - 50% of those read half or more.
 - 1 in 3 is forwarded.
 - 15% name a use case.
-- **30 Proof Runs booked and 20 held.** Holding is capped by 2 solutions engineers × ~5 builds a week, so the rest roll into January.
+- **30 Proof Runs booked and 20 held.** Holding is capped by solutions-engineering capacity, to be sized with Aerchain before launch (my working assumption: about 2 engineers × 5 builds a week), so the rest roll into January.
 
 ---
 
@@ -195,7 +195,7 @@ Each account gets its own link, and intent is scored on behaviour, not opens:
 
 10+ points means call the same day. For EU contacts, tracking runs under legitimate interest, with an opt-out.
 
-**Can 2 solutions engineers deliver 30 custom Proof Runs?**
+**Can solutions engineering deliver 30 custom Proof Runs?**
 No, which is why the target is 30 booked and 20 held in 30 days, with the rest in January. Tier 1 accounts jump the queue. Naming a use case is the strongest signal, and a solutions engineer pre-sets the limits within 48 hours.
 
 **What if they say "we're locked in until 2027"?**
