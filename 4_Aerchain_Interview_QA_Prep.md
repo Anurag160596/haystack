@@ -254,6 +254,28 @@ Email 5's answer: Aerchain works with SAP, Oracle and NetSuite, so a team can te
 
 ---
 
+---
+
+## 10. Cadence benchmarks you can quote (deep research, Dec 2026, each claim checked three times)
+
+*All of this is cold-outbound data. No checked source measures warm follow-up after a trade show, or replies from CPOs specifically. Say so if asked: the targets in the strategy are planning assumptions for a warmer audience.*
+
+| Claim | Source | How our cadence fits |
+|---|---|---|
+| Follow-ups bring in 40–60% of all replies. | Belkins 2026 (7.5M emails): emails 2–6 = 58.6% of replies. Instantly 2026: 42% after the first email. | We don't stop at one email. |
+| 3–5 emails is the sweet spot; returns fall after email 5 (reply rate 0.59% on email 1 vs 0.28% on email 6). | Belkins 2026 | We send 6 emails, but email 6 is a deliberate polite exit, not a pitch. |
+| Booking a meeting now takes about 7.4 touches across channels, up from 3.2 touches to a first response in 2022. | Outreach, 2026 | We use 8 touches: 6 emails, 1 call and 1 LinkedIn touch. |
+| C-level executives are 30.2% less likely to reply to cold email. | Gong, Jan 2026 | This is why we lead with their own words and with Tier 1 calls. |
+| Reply rates: C-level 0.42%, enterprises with 10,000+ employees 0.22% (cold). | Belkins 2025 | Our 25% reply target assumes warm contacts from real conversations at the event, not cold ones. |
+| Emails to executives work best at 50–100 words; replies drop sharply above 100. | Gong, 2026 | Email 2 is about 140 words because it carries the industry detail. Emails 1, 3–6 should stay under 100. A tighter email 2 is the first A/B test. |
+| Manual sends get about twice the median replies of automated ones (2.1% vs 1.1%). | Research synthesis (vendor data) | Emails go from the SDR's own inbox, with one line only they could write. |
+| Buyers increasingly want validation in their own environment. | Forrester, via the research | This supports the Proof Run ("proof on your own request"). No measured lift exists for it yet. |
+| Apple Mail Privacy Protection inflates open rates. | Industry consensus | We score what readers do on the brief, not opens. |
+
+**If asked "are your targets realistic?":** "Cold benchmarks sit between 0.2% and 3.4% reply. Ours are warm contacts who had real conversations at DPW New York, so I planned 25% for email 1, and the strategy calls it an assumption to calibrate against Aerchain's own post-event history. The design choices themselves follow the cold-outbound evidence: 3–5 emails inside a multichannel sequence of about 8 touches, short emails from the SDR's own inbox, and intent scored on reading behaviour, not opens."
+
+---
+
 ## 9. Last-minute checklist
 - [ ] Say the pitch in 60 seconds without notes.
 - [ ] Walk the one-pager top to bottom in 90 seconds.
