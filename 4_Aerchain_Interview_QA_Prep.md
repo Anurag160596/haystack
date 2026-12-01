@@ -338,13 +338,5 @@ Confirm logo-usage rights before external use.
 - **Why no outcome numbers?** No customer evidence exists for these industries. Any time saving would be invented, even if labelled "illustrative". The Proof Run is where the number gets measured, on their own request.
 - **Why do "FMCG", "consumer goods" and "CPG" all appear?** On purpose. The assignment and European readers say FMCG, the brief's edition label says consumer goods, and US data sources (KPMG) say CPG. All three mean the same segment.
 
-**Q: Where do the per-request numbers on the cards come from (3x, 5x, 30%, 80–90%)?**
-Each comes from the page for the agent doing the work on aerchain.io:
-- Negotiation: 3x faster deal closures; 80% time saved on deal finalization.
-- Vendor Onboarding: 5x faster vendor activation.
-- Invoice: 5x faster processing; 80% faster issue resolution.
-- Intake: 3x faster approval cycles.
-- Sourcing: 30% better cost efficiency; 40% more accurate supplier matches.
-- Evaluation: 80–90% less evaluation time.
-
-They are vendor-reported, with no stated baseline, and the brief says so. Each one names the business metric the request moves: cycle time, cost or supplier quality. The Proof Run is where the prospect sees it measured on their own request.
+**Q: Why do the cards list KPIs but no numbers?**
+Each card names the two KPIs its stakeholders are measured on. Examples: equipment uptime and sourcing cycle time for MRO spares; contract compliance and price variance for off-contract requests; cost per unit and time to award for packaging RFQs. The CPO sees which of their metrics the request moves, and the Proof Run measures it on their own request. Vendor percentages without a baseline would invite "of what?", so the page leaves them out.
