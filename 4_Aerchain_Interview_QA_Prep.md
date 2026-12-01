@@ -338,5 +338,11 @@ Confirm logo-usage rights before external use.
 - **Why no outcome numbers?** No customer evidence exists for these industries. Any time saving would be invented, even if labelled "illustrative". The Proof Run is where the number gets measured, on their own request.
 - **Why do "FMCG", "consumer goods" and "CPG" all appear?** On purpose. The assignment and European readers say FMCG, the brief's edition label says consumer goods, and US data sources (KPMG) say CPG. All three mean the same segment.
 
-**Q: Why do the cards list KPIs but no numbers?**
-Each card names the two KPIs its stakeholders are measured on. Examples: equipment uptime and sourcing cycle time for MRO spares; contract compliance and price variance for off-contract requests; cost per unit and time to award for packaging RFQs. The CPO sees which of their metrics the request moves, and the Proof Run measures it on their own request. Vendor percentages without a baseline would invite "of what?", so the page leaves them out.
+**Q: Why does the KPI section show no numbers?**
+Each request names the two KPIs its stakeholders own and says in one line how agents improve each. An arrow shows the direction: uptime up, cycle time down. Vendor percentages with no baseline would invite "of what?", so the Proof Run measures the KPI on the prospect's own request.
+
+**Research backing (deep research, 1 Dec 2026, three-way checked):**
+- **Trust:** BCG (Jul 2026) found trust in autonomous decisions is the top barrier to scaling agentic AI in procurement (71%), and most companies keep a human in control.
+- **Operating model:** Oliver Wyman (Mar 2026) has agents run standard requests within thresholds while people own exceptions. CPOs should demand audit-grade logs and proof in their own environment, which is the Proof Run.
+- **EU AI Act:** Article 14 binds only high-risk systems, and most source-to-pay agents are not high-risk; the Digital Omnibus delays high-risk duties to Dec 2027. Use its checklist (understand, monitor, override, stop) as a benchmark, not as a legal duty.
+- **Cadence:** Bridge Group 2025 shows phone-heavy SDR teams log more quality conversations. Keep emails short and insight-first.
