@@ -329,3 +329,5 @@ Confirm logo-usage rights before external use.
 - **Healthcare, Cloudnine:** shown on the logo wall only, with no testimonial or case study. Narayana Health came up as a lead but was not verified.
 - **Consumer goods:** AB InBev is the strongest customer, backed by a named testimonial and the Scalekit case study. Relaxo is on the logo wall only. Manjushree is an FMCG packaging supplier with a named testimonial, but the site has no usable logo for it.
 - **Funding coverage:** coverage from Mar 2026 (Inc42, Entrepreneur India, YourStory) gives only totals: 50+ enterprise customers, ~30 countries, ~USD 45B spend under management.
+
+**Trusted by removed (final):** the brief now shows only "Backed by", with all six investors in one row. It has no customer logos: the customer research found too few sector-matched customers with solid evidence. The customer mapping above stays here as interview prep in case someone asks who uses Aerchain.
